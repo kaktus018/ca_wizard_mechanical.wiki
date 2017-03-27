@@ -36,12 +36,12 @@ Next, assign all your restraints. If you do not want to lock a certain DOF, just
 ![restraints tab 1](https://github.com/kaktus018/ca_wizard_mechanical/blob/master/wikiImages/restraints.png)  
   
 ca_wizard_mechanical can also apply the rotation matrix to the restraint. To do so, check “Apply rotation matrix via Python function”. What will happen then is that code_aster will use the rotation matrix (implemented by a Python function) to compute the displacement of every single node. The advantage of doing so is obviously that you can apply rotations to the structure without the need to use a discrete element. You can also choose to only apply the rotation to one or two dimensions which means that only one or two DOFs will be locked by the restraint. In the image below you can see a setup with a surface that is twisted around the y-axis and is only restrained in x (y and z DOFs free). However, such a restraint will only be valid for very small rotations. Know what you are doing!
-Be aware that EFICAS will delete the python functions from your comm-file. So don’t use this feature if you intent to modify the file with EFICAS.
+Be aware that EFICAS will delete the python functions from your comm-file. So don’t use this feature if you intend to modify the file with EFICAS.
   
 ![restraints tab 2](https://github.com/kaktus018/ca_wizard_mechanical/blob/master/wikiImages/restraintsPython.png)  
   
 # Loads
-By now you should know how the create assignments in ca_wizard_mechanical. Do the same for all your loads. The image below shows a force applied to an edge.
+By now you should know how to create assignments in ca_wizard_mechanical. Do the same for all your loads. The image below shows a force applied to an edge.
   
 ![loads tab](https://github.com/kaktus018/ca_wizard_mechanical/blob/master/wikiImages/loads.png)  
   
